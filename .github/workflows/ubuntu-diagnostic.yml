@@ -1,0 +1,12 @@
+name: Ubuntu runner diagnostic
+on:
+  push:
+    branches: [diagnostics/ubuntu-runner]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "Ubuntu runner started"
